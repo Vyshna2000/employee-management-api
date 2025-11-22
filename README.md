@@ -17,14 +17,6 @@ This project provides REST APIs to create, list, update, delete, and filter empl
 
 ⚠️ Error handling for invalid IDs
 
-Bonus Features (Optional)
-
-📌 Pagination
-
-🔍 Search by Name
-
-📤 Export employees as CSV / JSON
-
 🏗️ Tech Stack
 
 Python
@@ -37,11 +29,11 @@ SQLite (default database)
 
 
 📦 Installation & Setup
-1️⃣ Clone the Repository
+Clone the Repository          
      git clone https://github.com/Vyshna2000/employee-management-api.git
     cd employee-management-api
 
-2️⃣ Create Virtual Environment
+Create Virtual Environment
     python -m venv emp
 Activate Environment
 Windows
