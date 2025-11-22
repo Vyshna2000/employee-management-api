@@ -5,25 +5,25 @@ This project provides REST APIs to create, list, update, delete, and filter empl
 
 🚀 Features
 
-Create Employee
+➕ Create Employee
 
-List All Employees
+📄 List All Employees
 
-Filter by Department
+🎯 Filter by Department
 
-Update Employee
+✏️ Update Employee
 
-Delete Employee
+❌ Delete Employee
 
-Error handling for invalid IDs
+⚠️ Error handling for invalid IDs
 
-Bonus Features (Optional):
+Bonus Features (Optional)
 
-Pagination
+📌 Pagination
 
-Search by Name
+🔍 Search by Name
 
-Export employees as CSV / JSON
+📤 Export employees as CSV / JSON
 
 🏗️ Tech Stack
 
@@ -35,35 +35,25 @@ Django REST Framework
 
 SQLite (default database)
 
+
 📦 Installation & Setup
 1️⃣ Clone the Repository
-git clone https://github.com/Vyshna2000/employee-management-api.git
-cd employee-management-api
+     git clone https://github.com/Vyshna2000/employee-management-api.git
+    cd employee-management-api
 
 2️⃣ Create Virtual Environment
-python -m venv env
-
-
-Activate it:
-
-Windows:
-
+    python -m venv emp
+Activate Environment
+Windows
 env\Scripts\activate
 
-
-Linux/Mac:
-
+Linux/Mac
 source env/bin/activate
 
-3️⃣ Install Dependencies
-pip install -r requirements.txt
-
-4️⃣ Run Migrations
+Run Migrations
 python manage.py migrate
 
-5️⃣ Start the Server
+Run
 python manage.py runserver
 
 
-Server runs at:
-👉 http://127.0.0.1:8000/
